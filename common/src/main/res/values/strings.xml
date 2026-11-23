@@ -568,7 +568,7 @@
     <string name="prioritize_internal_on_expanded">Use internal connection URL (use this if you typically turn location access off)</string>
     <string name="prioritize_internal_off">Use CoFarmer URL (recommended)</string>
     <string name="privacy_policy">Privacy policy</string>
-    <string name="privacy_url">https://privacy.enkitek.eu</string>
+    <string name="privacy_url">https://cofarmer.ai/en/privacy/</string>
     <string name="qrcode_processing_tag_error">Error while processing QR code tag</string>
     <string name="quick_settings">Quick settings</string>
     <string name="rate_limit_summary">Rate limit data</string>

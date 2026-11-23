@@ -112,7 +112,7 @@ fun AboutScreen(
             LinksCard(
                 onPrivacyClick = {
                     context.startActivity(
-                        Intent(Intent.ACTION_VIEW, Uri.parse("https://privacy.enkitek.eu"))
+                        Intent(Intent.ACTION_VIEW, Uri.parse(context.getString(commonR.string.privacy_url))),
                     )
                 },
                 onWebsiteClick = {

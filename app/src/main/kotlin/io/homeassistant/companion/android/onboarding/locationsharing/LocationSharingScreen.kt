@@ -42,7 +42,6 @@ import io.homeassistant.companion.android.util.compose.HAPreviews
 import io.homeassistant.companion.android.util.compose.rememberLocationPermission
 
 private val MaxContentWidth = MaxButtonWidth
-private const val PRIVACY_POLICY_URL = "https://enkitek.eu/privacy.html"
 
 @Composable
 internal fun LocationSharingScreen(
@@ -122,7 +121,7 @@ private fun LocationSharingContent(
             modifier = Modifier
                 .widthIn(max = MaxContentWidth)
                 .clickable {
-                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse(PRIVACY_POLICY_URL))
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse(context.getString(commonR.string.privacy_url)))
                     context.startActivity(intent)
                 },
         )
