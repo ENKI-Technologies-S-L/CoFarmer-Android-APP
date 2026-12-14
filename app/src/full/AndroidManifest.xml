@@ -3,9 +3,6 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <uses-sdk tools:overrideLibrary="com.google.android.gms.threadnetwork" />
-    <uses-permission android:name="com.google.android.gms.permission.CAR_FUEL" />
-    <uses-permission android:name="com.google.android.gms.permission.CAR_MILEAGE" />
-    <uses-permission android:name="com.google.android.gms.permission.CAR_SPEED" />
 
     <queries>
         <!-- For GMS Core/Play service -->
@@ -70,25 +67,9 @@
             android:name="com.google.firebase.messaging.default_notification_color"
             android:resource="@color/colorPrimary" />
 
-        <meta-data
-            android:name="androidx.car.app.minCarApiLevel"
-            android:value="1"/>
-        <meta-data
-            android:name="com.google.android.gms.car.application"
-            android:resource="@xml/automotive_app_desc"/>
-        <service
-            android:name=".vehicle.HaCarAppService"
-            android:intentMatchingFlags="allowNullAction"
-            android:exported="true"
-            tools:ignore="ExportedService,NewApi">
-            <!--As mentioned in the documentation it is safe to export this service without defining permission
-            https://developer.android.com/training/cars/apps#declare-carappservice
-            -->
-            <intent-filter>
-                <action android:name="androidx.car.app.CarAppService" />
-                <category android:name="androidx.car.app.category.IOT"/>
-            </intent-filter>
-        </service>
+        <!-- CoFarmer: Android Auto is not offered (CoFarmerFeatures.ANDROID_AUTO_ENABLED = false).
+             The com.google.android.gms.car.application meta-data and HaCarAppService were removed
+             so Google Play no longer lists or reviews the app for Android Auto. -->
         <service
             android:name="com.google.android.gms.metadata.ModuleDependencies"
             android:enabled="false"
